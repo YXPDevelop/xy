@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>关于“狐聊”软件的隐私政策用户协议</title>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Google Sans', 'Segoe UI', Roboto, Arial, sans-serif;
+            background: #f8f9fa;
+            color: #202124;
+            line-height: 1.7;
+            padding: 24px 16px 40px;
+            display: flex;
+            justify-content: center;
+        }
+        .container {
+            max-width: 880px;
+            width: 100%;
+            background: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.10);
+            padding: 32px 40px 40px;
+        }
+        /* Tabs (Google-style pill) */
+        .tabs {
+            display: flex;
+            gap: 4px;
+            background: #f1f3f4;
+            border-radius: 32px;
+            padding: 4px;
+            margin-bottom: 28px;
+            width: fit-content;
+        }
+        .tab-btn {
+            border: none;
+            background: transparent;
+            font-family: inherit;
+            font-size: 15px;
+            font-weight: 500;
+            color: #5f6368;
+            padding: 8px 24px;
+            border-radius: 28px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            letter-spacing: 0.2px;
+        }
+        .tab-btn:hover {
+            background: rgba(0,0,0,0.04);
+        }
+        .tab-btn.active {
+            background: #ffffff;
+            color: #1a73e8;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+        }
+        /* Panels */
+        .panel {
+            display: none;
+            animation: fadeIn 0.25s ease;
+        }
+        .panel.active {
+            display: block;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(6px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        /* Typography */
+        h1 {
+            font-size: 28px;
+            font-weight: 700;
+            letter-spacing: -0.4px;
+            margin: 0 0 8px 0;
+        }
+        h2 {
+            font-size: 20px;
+            font-weight: 500;
+            margin: 32px 0 12px 0;
+            letter-spacing: -0.2px;
+        }
+        h2:first-of-type {
+            margin-top: 0;
+        }
+        p {
+            margin: 0 0 14px 0;
+            font-size: 15px;
+            line-height: 1.8;
+        }
+        ul, ol {
+            margin: 6px 0 18px 24px;
+            font-size: 15px;
+            line-height: 1.8;
+        }
+        li {
+            margin-bottom: 6px;
+        }
+        .legal-meta {
+            font-size: 14px;
+            color: #5f6368;
+            background: #f8f9fa;
+            padding: 16px 20px;
+            border-radius: 8px;
+            border-left: 4px solid #1a73e8;
+            margin: 18px 0 26px 0;
+        }
+        .legal-meta strong {
+            color: #202124;
+        }
+        .divider {
+            border: none;
+            border-top: 1px solid #dadce0;
+            margin: 36px 0 30px 0;
+        }
+        .small-note {
+            font-size: 13px;
+            color: #80868b;
+            margin-top: 4px;
+            text-align: center;
+        }
+        .chip {
+            display: inline-block;
+            background: #e8f0fe;
+            color: #1a73e8;
+            font-size: 13px;
+            font-weight: 500;
+            padding: 2px 14px;
+            border-radius: 20px;
+            margin-right: 4px;
+        }
+        @media (max-width: 600px) {
+            .container { padding: 20px 16px; }
+            .tabs { width: 100%; justify-content: stretch; }
+            .tab-btn { flex: 1; text-align: center; padding: 8px 12px; font-size: 14px; }
+            h1 { font-size: 24px; }
+            h2 { font-size: 18px; }
+            ul, ol { margin-left: 16px; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+
+    <!-- Tabs -->
+    <div class="tabs" role="tablist">
+        <button class="tab-btn active" role="tab" aria-selected="true" data-panel="privacy" id="tab-privacy">隐私政策</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-panel="terms" id="tab-terms">用户协议</button>
+    </div>
+
+    <!-- ========== 隐私政策 ========== -->
+    <section class="panel active" id="panel-privacy" role="tabpanel" aria-labelledby="tab-privacy">
+        <h1>隐私政策</h1>
+        <p style="color:#5f6368; margin-bottom:6px;">最后更新：2026年7月15日</p>
+
+        <div class="legal-meta">
+            <strong>GeoRainP</strong>（以下简称「我们」）尊重并保护您的隐私。本政策详细说明我们如何收集、使用、存储、共享、转让及保护您在使用 <strong>狐聊</strong> 时提供的信息。本政策适用于华为应用市场发布的狐聊移动端应用程序（版本 2.6.0 及以上），并严格遵循《中华人民共和国个人信息保护法》《网络安全法》及《数据安全法》等相关法律法规。
+        </div>
+
+        <h2>1. 我们收集的信息范围</h2>
+        <p>为了向您提供即时通讯、社交互动及安全保障等核心服务，我们可能收集以下类别的个人信息：</p>
+        <ul>
+            <li><strong>账号注册信息：</strong>手机号码（用于实名认证及账号绑定）、昵称、头像、个性签名、性别、地区等您主动提供的个人资料。</li>
+            <li><strong>通讯内容数据：</strong>包括但不限于文本消息、图片、语音消息、视频文件、位置共享、文件传输等（所有消息均采用端到端加密，我们无法解密内容）。</li>
+            <li><strong>设备与网络信息：</strong>设备型号、操作系统版本、唯一设备标识符（IMEI/Android ID）、MAC地址、IP地址、网络类型、Wi-Fi信号强度、移动运营商信息。</li>
+            <li><strong>使用行为日志：</strong>登录/登出时间、会话时长、功能点击流、崩溃日志、性能数据、错误报告，用于故障排查和服务优化。</li>
+            <li><strong>通讯录（可选）：</strong>如您授权，我们可访问您的设备通讯录，帮助您查找已在狐聊注册的好友，我们不会存储您的通讯录内容。</li>
+            <li><strong>地理位置（可选）：</strong>当您使用“附近的人”或共享位置功能时，我们会收集精确或粗略位置信息，您可随时关闭此权限。</li>
+        </ul>
+
+        <h2>2. 信息的使用目的</h2>
+        <p>我们仅将收集的信息用于以下明确且合法的目的：</p>
+        <ul>
+            <li>提供、维护、优化狐聊的基础通讯、群组管理、文件传输等功能；</li>
+            <li>保障账号安全，防范欺诈、滥用、网络攻击等安全风险；</li>
+            <li>推送系统通知、版本更新、安全提醒及服务公告（您可在设置中关闭）；</li>
+            <li>分析使用趋势，改进用户体验，开发新功能；</li>
+            <li>履行法律法规规定的义务，如配合司法机关调查、履行网络安全保护责任。</li>
+        </ul>
+        <p>我们<strong>不会</strong>将您的个人信息用于任何与狐聊服务无关的商业营销活动，也不会向第三方出售或共享您的个人数据，除非获得您的单独同意或法律另有规定。</p>
+
+        <h2>3. 数据存储与安全保障</h2>
+        <ul>
+            <li><strong>存储地点：</strong>所有数据存储于中华人民共和国境内（不含港澳台）的安全服务器，严格遵守《数据安全法》及《个人信息保护法》关于数据出境的规定，我们不会将您的数据向境外传输。</li>
+            <li><strong>存储期限：</strong>我们仅在您使用狐聊期间保留必要的数据。您注销账号后，我们将在 15 个工作日内删除或匿名化处理您的全部个人信息，法律法规另有要求的除外。</li>
+            <li><strong>安全技术：</strong>我们采用传输层加密（TLS 1.3）、端到端加密（Signal 协议）、数据脱敏、访问控制、防火墙、入侵检测等多层防护措施，定期开展安全审计和渗透测试，竭力防止数据泄露、损毁或丢失。</li>
+            <li><strong>安全事件应对：</strong>若发生或可能发生个人信息泄露、毁损、丢失等安全事件，我们将立即启动应急预案，并在 72 小时内向监管部门报告，同时以应用内通知、邮件等方式告知您。</li>
+        </ul>
+
+        <h2>4. 您的数据主体权利</h2>
+        <p>您对自己在狐聊中的个人信息依法享有以下权利，我们将为您提供便捷的行使途径：</p>
+        <ul>
+            <li><strong>查阅与更正：</strong>您可在「个人资料」页面随时查看并修改您的昵称、头像、性别、地区等信息。</li>
+            <li><strong>删除与注销：</strong>您可通过应用里的注销账号等方法申请删除您的全部数据，我们将在 15 个工作日内完成处理。</li>
+            <li><strong>撤回同意：</strong>您可随时在设备系统设置中关闭相机、麦克风、通讯录、定位等权限，撤回您的授权，不影响您使用基本通讯功能。</li>
+            <li><strong>获取副本：</strong>您有权以结构化、通用格式获取您个人数据的副本，您可通过下方邮箱提出请求。</li>
+            <li><strong>投诉举报：</strong>如您认为我们的处理行为侵犯了您的权益，您有权向网信、工信等监管部门投诉。</li>
+        </ul>
+
+        <h2>5. 未成年人信息保护</h2>
+        <p>狐聊不面向未满 14 周岁的儿童提供服务。如您是 14 周岁以上、18 周岁以下的未成年人，请在您的监护人充分阅读并同意本政策的前提下使用狐聊。若我们发现有未成年人未经监护人同意提供个人信息，我们将依法及时删除相关数据，并对账号采取限制措施。</p>
+
+        <h2>6. 第三方SDK与服务</h2>
+        <p>为实现消息推送、统计分析、地图定位等特定功能，狐聊可能集成第三方 SDK，包括但不限于：</p>
+        <ul>
+            <li><strong>华为推送 SDK：</strong>用于系统级消息推送，需要收集设备标识信息，详细说明请查阅华为隐私政策；</li>
+            <li><strong>友盟+ SDK：</strong>用于统计分析及崩溃报告，需要收集设备信息及使用日志，其数据处理遵循友盟隐私政策；</li>
+            <li><strong>高德地图 SDK：</strong>当您使用位置分享功能时，将调用高德定位服务，其数据收集范围包括经纬度、设备信息等。</li>
+        </ul>
+        <p>我们建议您查阅上述第三方的隐私政策以充分了解信息处理详情。我们也会审慎评估第三方SDK的安全性，并监督其遵守法律法规。</p>
+
+        <h2>7. 隐私政策的更新</h2>
+        <p>我们可能根据法律法规变化或业务调整适时修订本隐私政策。对于重大变更（如个人信息处理目的、方式、范围发生改变，或您的主要权利发生变化），我们将通过应用内弹窗、公告或站内信等方式显著通知您。修订版本自公告所示生效日期起适用，若您继续使用狐聊，即表示您接受修订后的政策。</p>
+
+        <h2>8. 联系我们</h2>
+        <p>如您对本隐私政策或个人信息处理有任何疑问、建议、投诉或需要行使您的权利，请通过以下方式联系我们：</p>
+        <ul>
+            <li>电子邮箱：<strong>xinyun12345676@163.com</strong></li>
+            <li>在线反馈：狐聊 App 内「设置 — 帮助与反馈」</li>
+            <li>我们将在收到您的请求后 15 个工作日内给予答复。如您对我们的答复不满意，您还可以向有管辖权的网信部门或法院寻求救济。</li>
+        </ul>
+
+        <hr class="divider" />
+        <p class="small-note">
+            <span class="chip">华为应用市场</span> 合规声明：本应用已通过华为应用市场隐私检测，符合 <em>《华为应用市场隐私保护审核标准》</em> 要求。
+        </p>
+    </section>
+
+    <!-- ========== 用户协议 ========== -->
+    <section class="panel" id="panel-terms" role="tabpanel" aria-labelledby="tab-terms">
+        <h1>用户协议</h1>
+        <p style="color:#5f6368; margin-bottom:6px;">版本号：V2.6.0 · 生效日期：2026年7月15日</p>
+
+        <div class="legal-meta">
+            本协议由 <strong>GeoRainP</strong>（以下简称「我们」）与 <strong>狐聊</strong> 用户（以下简称「您」）共同缔结。请您仔细阅读本协议全部条款，特别是以加粗或下划线方式显著提示的免责、责任限制、争议解决等可能影响您重大权益的内容。您下载、安装、注册或使用狐聊即表示您已充分理解并同意本协议的全部内容。
+        </div>
+
+        <h2>1. 服务说明与范围</h2>
+        <p>狐聊是一款基于互联网的即时通讯软件，为您提供以下主要服务：</p>
+        <ul>
+            <li><strong>即时消息：</strong>支持一对一及群组聊天，发送文字、图片、语音、视频、文件及位置共享；</li>
+            <li><strong>社交功能：</strong>好友添加、好友管理、群组创建与管理、个人主页展示；</li>
+            <li><strong>增值服务：</strong>未来可能推出的表情商店、云备份、高级安全功能等（具体以实际提供为准）；</li>
+            <li><strong>账号管理：</strong>注册、登录、密码找回、账号注销等。</li>
+        </ul>
+        <p>服务通过华为应用市场及其他授权渠道向中华人民共和国大陆地区用户提供，我们保留在必要时调整服务内容、功能或停止某项服务的权利，但会提前通知您。</p>
+
+        <h2>2. 账号注册与使用规范</h2>
+        <ul>
+            <li><strong>注册要求：</strong>您需使用本人有效的邮箱完成注册，并承诺提供真实、准确、完整的个人资料。如因信息不实导致账号无法使用或造成其他损失，由您自行承担。</li>
+            <li><strong>账号安全：</strong>您对账号及密码负有妥善保管的责任，不得以任何形式出借、转让、出租或售卖您的账号。因您自身原因（如密码泄露、设备丢失、遭受钓鱼等）导致的账号被盗、数据丢失或财产损失，我们不承担赔偿责任。</li>
+            <li><strong>账号注销：</strong>您可随时通过账号注销等渠道申请注销，注销后所有数据将被清除且无法恢复，请谨慎操作。</li>
+            <li><strong>实名认证：</strong>根据《网络安全法》及相关规定，您需完成手机号或国内认证邮箱实名认证方可使用全部功能，我们仅将手机号或国内认证邮箱用于认证目的。</li>
+        </ul>
+
+        <h2>3. 用户行为规范与禁止事项</h2>
+        <p>您在使用狐聊时，应遵守中华人民共和国法律法规、社会主义核心价值观及网络文明公约，不得利用本服务从事以下行为：</p>
+        <ul>
+            <li>发布、传播、存储违反宪法、法律法规、国家政策或危害国家安全的内容；</li>
+            <li>散布谣言、诽谤、侮辱、恐吓他人，或侵犯他人名誉权、隐私权、肖像权、知识产权等合法权益；</li>
+            <li>传播淫秽、色情、赌博、暴力、恐怖、毒品、枪支等违法或不良信息，或诱导他人实施违法行为；</li>
+            <li>干扰、破坏狐聊的服务器、网络或客户端正常运行，包括但不限于植入病毒、木马、恶意代码、进行DDoS攻击等；</li>
+            <li>进行任何形式的商业广告、传销、虚假信息发布或诈骗活动；</li>
+            <li>未经授权收集、抓取其他用户的个人信息或通讯内容；</li>
+            <li>其他违反公序良俗、损害国家利益、社会公共利益或他人合法权益的行为。</li>
+        </ul>
+        <p>若我们发现或收到举报证实您存在上述违规行为，我们有权视情节采取警告、限制部分功能、临时或永久封禁账号、冻结或删除违规内容，并向主管机关报告等措施，由此造成的损失由您自行承担。</p>
+
+        <h2>4. 知识产权声明</h2>
+        <ul>
+            <li><strong>狐聊软件：</strong>狐聊应用程序（包括但不限于源代码、目标代码、界面设计、图标、商标、标识、动画效果、版式等）的知识产权及所有权均归 GeoRainP 所有。未经我们书面授权，您不得反编译、反向工程、复制、修改、分发、创作衍生作品或进行任何形式的商业利用。</li>
+            <li><strong>用户内容：</strong>您通过狐聊发送、上传、分享的文字、图片、音频、视频等内容的著作权仍归您或相关权利人所有。但您授予我们在服务范围内为传输、展示、存储、推荐等目的所必需的、免费的、非独占的使用许可。您承诺上传的内容不侵犯任何第三方的知识产权，否则您需承担全部法律责任。</li>
+            <li><strong>商标权：</strong>“狐聊”及图形商标为 GeoRainP 的注册商标，未经许可不得擅自使用。</li>
+        </ul>
+
+        <h2>5. 免责声明</h2>
+        <ul>
+            <li><strong>不可抗力：</strong>因自然灾害、战争、恐怖袭击、政府行为、罢工、网络运营商故障、电力中断等不可抗力因素导致服务中断、数据丢失或其他损害，我们不承担违约责任，但会尽力恢复服务。</li>
+            <li><strong>第三方链接与内容：</strong>狐聊中可能包含指向第三方网站的链接或第三方提供的内容，我们对这些第三方内容的合法性、准确性、安全性及隐私保护不作任何担保，您访问第三方内容需自行承担风险。</li>
+            <li><strong>服务质量：</strong>我们致力于保障服务的稳定与安全，但互联网服务不可避免地会受到网络环境、设备性能、技术局限等影响，我们不承诺服务完全无中断、无延迟、无错误，您理解并接受这些固有风险。</li>
+            <li><strong>用户行为风险：</strong>您与其他用户之间的互动、分享内容等行为，由您自行判断并承担风险。我们不承担因用户间争议、纠纷或违法行为导致的任何责任。</li>
+        </ul>
+
+        <h2>6. 责任限制</h2>
+        <p>在法律允许的最大范围内，GeoRainP 及其关联方对因使用或无法使用狐聊所导致的任何间接、偶然、特殊、惩罚性或附带损害（包括但不限于数据丢失、业务中断、利润损失、商誉受损等）不承担责任。我们的累计赔偿责任总额，不超过您为使用狐聊所支付的费用总额（如有）。本条责任限制不适用于因我们的故意或重大过失造成的人身伤亡或财产损失。</p>
+
+        <h2>7. 协议的修改与终止</h2>
+        <ul>
+            <li><strong>修改：</strong>我们有权根据法律法规更新、业务发展或用户反馈修订本协议，修订版本将通过应用内公告、弹窗、站内信等方式通知您。若您继续使用狐聊，视为您接受修订后的协议；如您不同意，可停止使用并注销账号。</li>
+            <li><strong>终止：</strong>您可随时停止使用并注销账号以终止本协议。我们亦可因您违反本协议或法律法规，或出于安全、运营等原因，单方终止向您提供服务，并删除您的数据，但会提前通知您（紧急情况除外）。</li>
+            <li><strong>协议终止后：</strong>您将无法登录账号，已发布的内容可能被清除，但我们已经备份的、基于法律要求需要保留的数据除外。</li>
+        </ul>
+
+        <h2>8. 通知送达</h2>
+        <p>我们通过应用内通知、弹窗、推送消息、电子邮件或短信等方式向您发送通知。若您使用狐聊，即视为您同意上述通知方式。您有义务确保联系方式有效，因您未及时查看通知而造成的损失，我们不承担责任。</p>
+
+        <h2>9. 可分割性与弃权</h2>
+        <p>如果本协议的任何条款被有管辖权的法院认定为无效或不可执行，该条款应在最小范围内予以调整或删除，不影响其余条款的效力。我们未行使或未执行本协议项下的任何权利，不构成对该权利或条款的放弃。</p>
+
+        <h2>10. 法律适用与争议解决</h2>
+        <p>本协议的订立、履行、解释及争议解决均适用中华人民共和国法律（不考虑冲突法规则）。因本协议或狐聊服务引起的任何争议，双方应首先通过友好协商解决；协商不成的，任何一方均有权将争议提交至 <strong>GeoRainP 所在地有管辖权的人民法院</strong> 诉讼解决。诉讼过程中，双方仍应继续履行本协议无争议的其他部分。</p>
+
+        <h2>11. 联系我们</h2>
+        <p>如您对本协议有任何疑问、意见或建议，或需要举报违规行为，欢迎通过以下方式联系我们：</p>
+        <ul>
+            <li>电子邮箱：<strong>xinyun12345676@163.com</strong></li>
+            <li>在线反馈：狐聊 App 内「设置 — 帮助与反馈」</li>
+            <li>我们将在 15 个工作日内对您的合理诉求予以回复。</li>
+        </ul>
+
+        <hr class="divider" />
+        <p class="small-note">
+            <span class="chip">华为应用市场</span> 本协议符合华为应用市场《开发者分发协议》及《应用审核规范》之要求。
+        </p>
+    </section>
+
+</div>
+
+<script>
+    (function() {
+        const tabs = document.querySelectorAll('.tab-btn');
+        const panels = {
+            privacy: document.getElementById('panel-privacy'),
+            terms: document.getElementById('panel-terms')
+        };
+
+        function activateTab(panelId) {
+            tabs.forEach(btn => {
+                const isActive = btn.dataset.panel === panelId;
+                btn.classList.toggle('active', isActive);
+                btn.setAttribute('aria-selected', isActive ? 'true' : 'false');
+            });
+            Object.keys(panels).forEach(key => {
+                panels[key].classList.toggle('active', key === panelId);
+            });
+            if (history.replaceState) {
+                history.replaceState(null, '', '#' + panelId);
+            }
+        }
+
+        tabs.forEach(btn => {
+            btn.addEventListener('click', function(e) {
+                const panelId = this.dataset.panel;
+                if (panelId) activateTab(panelId);
+            });
+            btn.addEventListener('keydown', function(e) {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    this.click();
+                }
+            });
+        });
+
+        // 从 hash 恢复
+        function restoreFromHash() {
+            const hash = window.location.hash.replace('#', '');
+            if (hash === 'terms' || hash === 'privacy') activateTab(hash);
+            else activateTab('privacy');
+        }
+        window.addEventListener('hashchange', function() {
+            const hash = window.location.hash.replace('#', '');
+            if (hash === 'terms' || hash === 'privacy') activateTab(hash);
+        });
+        restoreFromHash();
+    })();
+</script>
+
+</body>
+</html>
